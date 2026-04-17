@@ -186,7 +186,7 @@ const Footer = ({
           <ul className="space-y-4 font-medium">
             <li className="flex items-start gap-3">
               <MapPin className="text-[#cc0000] mt-1 flex-shrink-0" size={18} />
-              <span>681 Andersen Drive<br />Pittsburgh, PA 15220</span>
+              <span>730 Holiday Drive<br />Pittsburgh, PA 15220</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone className="text-[#cc0000] flex-shrink-0" size={18} />
@@ -743,7 +743,7 @@ const ContactView = () => {
                   <div className="bg-[#0a0a0a] p-3 rounded-none skew-x-[-10deg]"><MapPin size={20} className="text-white skew-x-[10deg]" /></div>
                   <div>
                     <p className="font-bold uppercase tracking-wide mb-1">Address</p>
-                    <p className="text-white/80 text-sm leading-relaxed font-medium">681 Andersen Drive<br />Pittsburgh, PA 15220</p>
+                    <p className="text-white/80 text-sm leading-relaxed font-medium">730 Holiday Drive<br />Pittsburgh, PA 15220</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
