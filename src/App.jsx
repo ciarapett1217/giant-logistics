@@ -334,7 +334,7 @@ const HomeView = ({
               {[{
               step: '01',
               title: 'Book Shipment',
-              desc: 'Get an instant quote and book your shipment through our digital portal.'
+              desc: 'Get a quote and book a shipment through your personally assigned team member.'
             }, {
               step: '02',
               title: 'We Transport',
@@ -342,7 +342,7 @@ const HomeView = ({
             }, {
               step: '03',
               title: 'Delivery',
-              desc: 'Real-time tracking until the package safely reaches its final destination.'
+              desc: 'Real-time tracking until the load safely reaches its final destination.'
             }].map((item, i) => <FadeIn key={i} delay={i * 0.2} className="relative text-center">
                   <div className="w-16 h-16 mx-auto bg-[#0a0a0a] border-4 border-slate-50 flex items-center justify-center relative z-10 shadow-lg mb-6 text-white font-black text-xl rounded-none skew-x-[-10deg]">
                     <div className="skew-x-[10deg]">{item.step}</div>
